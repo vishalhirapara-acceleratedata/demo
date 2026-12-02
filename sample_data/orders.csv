@@ -1,0 +1,6 @@
+order_id,customer_id,product,quantity,total_usd,order_date
+101,1,Laptop,1,1200.00,2024-06-01
+102,2,Phone,2,800.00,2024-06-03
+103,3,Tablet,1,450.00,2024-06-05
+104,4,Monitor,2,600.00,2024-06-07
+105,5,Keyboard,3,150.00,2024-06-09

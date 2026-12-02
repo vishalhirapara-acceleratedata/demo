@@ -1,0 +1,6 @@
+product_id,name,category,price_usd,stock
+P001,Laptop,Electronics,1200.00,50
+P002,Phone,Electronics,400.00,200
+P003,Tablet,Electronics,450.00,80
+P004,Monitor,Electronics,300.00,60
+P005,Keyboard,Accessories,50.00,300

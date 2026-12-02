@@ -1,0 +1,6 @@
+txn_id,account_id,type,amount_usd,txn_date
+T001,ACC100,credit,5000.00,2024-07-01
+T002,ACC101,debit,200.00,2024-07-02
+T003,ACC102,credit,1500.00,2024-07-03
+T004,ACC103,debit,750.00,2024-07-04
+T005,ACC100,debit,300.00,2024-07-05
