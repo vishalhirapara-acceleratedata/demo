@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,status,total_amount,currency
+ORD-10001,CUST-5521,2026-11-01,delivered,124.99,USD
+ORD-10002,CUST-3847,2026-11-05,shipped,89.50,USD
+ORD-10003,CUST-7102,2026-11-12,processing,245.00,EUR
+ORD-10004,CUST-5521,2026-11-18,cancelled,37.75,USD
+ORD-10005,CUST-9933,2026-11-25,delivered,512.30,GBP

@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,phone,city,country
+1001,Alice,Johnson,alice.johnson@email.com,+1-555-234-5678,New York,USA
+1002,Carlos,Mendez,carlos.mendez@email.com,+34-612-345-678,Madrid,Spain
+1003,Priya,Sharma,priya.sharma@email.com,+91-98765-43210,Mumbai,India
+1004,James,O'Brien,james.obrien@email.com,+44-7911-123456,London,UK
+1005,Yuki,Tanaka,yuki.tanaka@email.com,+81-90-1234-5678,Tokyo,Japan
